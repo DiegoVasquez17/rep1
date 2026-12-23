@@ -15,4 +15,8 @@ app.get("/api/productos", async (req, res) => {
 });
 
 const PORT = process.env.PORT || 3000;
+// PARA VERCEL:
+app.get("/", (req, res) => {
+  res.redirect("/index.html");
+});
 app.listen(PORT, () => console.log(`http://localhost:${PORT}`));
