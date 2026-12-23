@@ -1,4 +1,4 @@
-name: Desplegar prueba/public en GitHub Pages
+name: Desplegar prueba_bd/public en GitHub Pages
 
 on:
   push:
@@ -23,7 +23,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './prueba/public'
+          path: './prueba_bd/public'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
